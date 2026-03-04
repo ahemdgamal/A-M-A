@@ -1,14 +1,12 @@
-import { initializeApp } from "https://www.gstatic.com/firebasejs/12.10.0/firebase-app.js";
-import { getFirestore, collection, getDocs, doc, updateDoc } from "https://www.gstatic.com/firebasejs/12.10.0/firebase-firestore.js";
-import { getAuth, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/12.10.0/firebase-auth.js";
-
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "YOUR_KEY",
+  apiKey: "AIzaSyDZZGFzfqGdS1xt276jpDrT18mhFhWgIf8",
   authDomain: "glamour-831f8.firebaseapp.com",
   projectId: "glamour-831f8",
   storageBucket: "glamour-831f8.firebasestorage.app",
   messagingSenderId: "276384349032",
   appId: "1:276384349032:web:0b8885f570be09de5f34dd",
+  measurementId: "G-PF7C6S6DLC"
 };
 
 const app = initializeApp(firebaseConfig);
