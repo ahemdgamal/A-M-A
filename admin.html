@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Admin Panel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Admin Panel</h2>
+
+<div id="adminSection" style="display:none;">
+  <input type="text" id="name" placeholder="Product Name">
+  <input type="text" id="description" placeholder="Description">
+  <input type="number" id="price" placeholder="Price">
+  <input type="number" id="oldPrice" placeholder="Old Price">
+  <input type="number" id="stock" placeholder="Stock">
+  <input type="text" id="image" placeholder="Image URL">
+  <label>New Product? <input type="checkbox" id="isNew"></label>
+  <button onclick="addProduct()">Add Product</button>
+
+  <h3>All Products</h3>
+  <div id="adminProducts"></div>
+</div>
+
+  <button onclick="logoutAdmin()">Logout</button>
+<script type="module" src="admin.js"></script>
+</body>
+</html>

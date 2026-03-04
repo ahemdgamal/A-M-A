@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Product</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="productDetails"></div>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/12.10.0/firebase-app.js";
+import { getFirestore, doc, getDoc } from "https://www.gstatic.com/firebasejs/12.10.0/firebase-firestore.js";
+
+const firebaseConfig = { /* نفس الكونفيج */ };
+const app = initializeApp(firebaseConfig);
+const db = getFirestore(app);
+
+const id = new URLSearchParams(window.location.search).get("id");
+const snap = await getDoc(doc(db,"products",id));
+const p = snap.data();
+
+document.getElementById("productDetails").innerHTML = `
+  <img src="${p.image}" width="300">
+  <h2>${p.name}</h2>
+  <p>${p.description}</p>
+  <h3>${p.price} EGP</h3>
+  <button onclick="buyNow(${p.price})">Buy Now</button>
+`;
+
+window.buyNow = async (price)=>{
+  const res = await fetch("paymob.php",{
+    method:"POST",
+    headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({amount:price})
+  });
+  const data = await res.json();
+  window.location = data.iframe_url;
+}
+</script>
+</body>
+</html>
