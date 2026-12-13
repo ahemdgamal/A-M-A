@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <title>AMA Restaurant</title>
+</head>
+<style>
+body {
+    background-color: #000;
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.65),
+            rgba(0, 0, 0, 0.75)
+        ),
+        url(background.jpg);
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+
+    color: #f1ead8;
+    line-height: 1.6;
+    font-family: "DM Sans", Arial, sans-serif;
+}
+
+h1 h2 h3 {
+    font-family:"Outfit", Arial, sans-serif;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 6%;
+    border-bottom: 1px solid #b8892a;
+}
+
+#main {
+    display: flex; 
+    align-items: center; 
+    gap: 12px; 
+    text-decoration: none;
+    height: 52px; 
+    width: auto;
+    mix-blend-mode: screen;
+}
+
+#list {
+    display: flex; 
+    gap: 28px; 
+    list-style: none;
+}
+
+nav a {
+    color: #f1ead8; text-decoration: none; padding-bottom: 4px;
+}
+
+nav ul a:hover, nav ul a.active { 
+    color: #eebd4f;
+    border-bottom: 2px solid #eebd4f;
+ }
+
+.head {
+    margin-left: 50px;
+}
+
+
+
+
+h1{
+    margin-top: 48px;
+    margin-bottom: 8px;
+    color: #eebd4f;
+    font-size: 2.4rem;
+}
+b{
+    display: block;
+    color: white;
+    margin-bottom: 35px;
+    font-size: 20px;
+}
+
+.booking {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    margin: 0 6% 30px 40px;
+}
+.side-logo {
+    flex: 1 1 280px;
+    min-width: 0;
+    max-width: 520px;
+    height: auto;
+
+}
+form {
+    flex: 1 1 320px;
+    max-width: 520px;
+    display: grid;
+    gap: 16px;
+    padding: 28px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(14px) saturate(140%);
+    -webkit-backdrop-filter: blur(10px) saturate(120%);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 18px;
+    box-shadow: 0 8px 32px rgba(250, 194, 141, 0.54), inset 0 1px 0 rgba(255, 255, 255, 0.15);
+}
+lable{
+    display: block;
+    color: white;
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+input,textarea{
+    display: block;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.3);
+    color: #eebd4f;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 10px;
+    padding: 13px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+textarea{
+    min-height: 130px;
+    resize:vertical;
+}
+input::placeholder,textarea::placeholder{
+    color:#cbd5e1 ;
+}
+input:focus,textarea:focus{
+    outline:none;
+    border-color:#eebd4f;
+}
+button[type="submit"]{
+    display: block;
+    width: 100%;
+    background-color: #eebd4f;
+    color: #2d2a22;
+    border :none; 
+    border-radius: 10px;
+    padding: 14px 20px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+}
+button[type="submit"]:hover{
+    background-color: #f1ead8;
+}
+
+
+
+
+footer { border-top: 1px solid #b8892a; color: #a9a290; text-align: center; padding: 28px; }
+</style>
+<style>
+/* nav */
+html { overflow-y: scroll; }
+body { margin: 0; padding: 0; }
+body nav { display: flex; justify-content: space-between; align-items: center; box-sizing: border-box; width: 100%; height: 81px; margin: 0; padding: 14px 6%; border-bottom: 1px solid #b8892a; font-family: "DM Sans", Arial, sans-serif; font-size: 16px; line-height: 1.6; }
+body nav #main { height: 52px; width: auto; margin: 0; padding: 0; mix-blend-mode: screen; }
+body nav #list { display: flex; gap: 28px; margin: 0; padding: 0; list-style: none; }
+body nav #list li { margin: 0; padding: 0; }
+body nav #list a { margin: 0; padding: 0 0 4px; font-size: 16px; font-weight: 400; letter-spacing: normal; text-transform: none; text-decoration: none; color: #f1ead8; border-bottom: 2px solid transparent; }
+body nav #list a:hover, body nav #list a.active { color: #eebd4f; border-bottom-color: #eebd4f; }
+</style>
+<body>
+    <nav>
+        <img src="ama-logo.png" alt="ama-logo" id="main">
+        <ul id="list">
+        <li class="home"><a href="home.html" target="_parent">Home</a></li>
+        <li class="menu"><a href="Menu.html" target="_parent">Menu</a></li>
+        <li class="contact"><a>Contact</a></li>
+        </ul>
+    </nav>
+    
+    <div class="head">
+   <h1>Book a table</h1>
+    <p>tell us when you are coming and how many people , and we will confirm</p>
+    </div>
+
+    <div class="booking">
+    <form >
+        <div>
+            <label for="name">Name</label>
+            <input id="name"  placeholder="your name">
+        </div>
+        <div>
+            <label for="email">Email</label>
+            <input id="email"  placeholder="name@example.com">
+        </div>
+        <div>
+            <label for="phone">Mobile number</label>
+            <input id="phone"  placeholder="01XXXXXXXX">
+        </div>
+        <div>
+            <label for="address">Address</label>
+            <input id="address"  placeholder="city">
+        </div>
+        <div>
+            <button type="submit">send request</button>
+        </div>
+    </form>
+    <img src="ama-logo.png" alt="AMA Restaurant logo" class="side-logo">
+    </div>
+
+
+
+    
+</body>
+    <footer>&copy; 2026 AMA Restaurant. Made by our team.</footer>
+</html>
