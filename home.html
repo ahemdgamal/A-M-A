@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
+
+    <title>AMA Restaurant</title>
+
+    <style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000;
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.65),
+            rgba(0, 0, 0, 0.75)
+        ),
+        url(background.jpg);
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+
+    color: #f1ead8;
+    line-height: 1.6;
+    font-family: "DM Sans", Arial, sans-serif;
+}
+
+
+
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 40px;
+
+    padding: 65px 5.5% 70px;
+
+    min-height: 540px;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: clamp(4rem, 6vw, 6rem);
+    font-weight: 700;
+    line-height: 1.15;
+
+    font-family: "Outfit", Arial, sans-serif;
+
+    color: #eebd4f;
+}
+
+.hero p {
+    max-width: 44ch;
+
+    margin: 25px 0 35px;
+
+    color: #a9a290;
+
+    font-size: 1.51rem;
+    line-height: 1.7;
+}
+
+.hero img {
+    width: min(300px, 25vw);
+    height: auto;
+    mix-blend-mode: screen;
+}
+
+
+
+
+.btn {
+    display: inline-block;
+
+    background: #eebd4f;
+    color: #000000;
+
+    padding: 20px 45px;
+
+    border-radius: 6px;
+
+    font-weight: 700;
+    font-size: 1.3rem;
+
+    border: none;
+
+    cursor: pointer;
+
+    transition: background .2s, transform .2s;
+}
+
+.btn:hover {
+    background: #fff;
+    transform: translateY(-3px);
+}
+
+
+
+section {
+    padding: 55px 6%;
+}
+
+section h2 {
+    font-family: "Outfit", Arial, sans-serif;
+
+    font-size: 2.4rem;
+
+    margin-bottom: 12px;
+
+    color: #eebd4f;
+}
+
+.sub {
+    margin-bottom: 36px;
+
+    max-width: 55ch;
+
+    color: #a9a290;
+}
+
+
+
+
+.cards {
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+
+    gap: 24px;
+}
+
+.card {
+    position: relative;
+
+    min-height: 250px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+
+    overflow: hidden;
+
+    padding: 24px;
+
+    border: 1px solid #2a2418;
+    border-radius: 8px;
+
+    background-size: cover;
+    background-position: center;
+
+    transition: transform .3s, border-color .3s;
+}
+
+
+
+.card:nth-child(1) {
+    background-image:
+        linear-gradient(to top, rgba(0,0,0,.95), rgba(0,0,0,.1)),
+        url("https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=800");
+}
+
+.card:nth-child(2) {
+    background-image:
+        linear-gradient(to top, rgba(0,0,0,.95), rgba(0,0,0,.1)),
+        url("https://images.unsplash.com/photo-1544025162-d76694265947?w=800");
+}
+
+.card:nth-child(3) {
+    background-image:
+        linear-gradient(to top, rgba(0,0,0,.95), rgba(0,0,0,.1)),
+        url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800");
+}
+
+.card:hover {
+    border-color: #eebd4f;
+    transform: translateY(-6px);
+}
+
+.card h3 {
+    margin: 12px 0 8px;
+
+    font-family: "Outfit", Arial, sans-serif;
+
+    font-size: 1.5rem;
+
+    color: #eebd4f;
+}
+
+.card p {
+    color: #f1ead8;
+}
+
+
+
+footer {
+    border-top: 1px solid #b8892a;
+
+    color: #a9a290;
+
+    text-align: center;
+
+    padding: 28px;
+}
+
+
+
+
+@media (max-width: 768px) {
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+
+        padding: 60px 6%;
+        gap: 35px;
+    }
+
+    .hero img {
+        width: 190px;
+    }
+
+    .hero h1 {
+        font-size: clamp(3.5rem, 10vw, 5rem);
+    }
+
+    .hero p {
+        font-size: 1.1rem;
+        margin: 20px auto 30px;
+    }
+
+    .btn {
+        padding: 15px 30px;
+        font-size: 1rem;
+    }
+
+    section {
+        padding: 50px 6%;
+    }
+
+    section h2 {
+        font-size: 2rem;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        min-height: 260px;
+    }
+
+}
+
+/* nav */
+html { overflow-y: scroll; }
+body { margin: 0; padding: 0; }
+body nav { display: flex; justify-content: space-between; align-items: center; box-sizing: border-box; width: 100%; height: 81px; margin: 0; padding: 14px 6%; border-bottom: 1px solid #b8892a; font-family: "DM Sans", Arial, sans-serif; font-size: 16px; line-height: 1.6; }
+body nav #main { height: 52px; width: auto; margin: 0; padding: 0; mix-blend-mode: screen; }
+body nav #list { display: flex; gap: 28px; margin: 0; padding: 0; list-style: none; }
+body nav #list li { margin: 0; padding: 0; }
+body nav #list a { margin: 0; padding: 0 0 4px; font-size: 16px; font-weight: 400; letter-spacing: normal; text-transform: none; text-decoration: none; color: #f1ead8; border-bottom: 2px solid transparent; }
+body nav #list a:hover, body nav #list a.active { color: #eebd4f; border-bottom-color: #eebd4f; }
+</style>
+</head>
+
+<body>
+
+    <nav>
+        <img src="ama-logo.png" alt="ama-logo" id="main">
+
+        <ul id="list">
+            <li class="home"><a class="active">Home</a></li>
+            <li class="menu"><a href="Menu.html" target="_parent">Menu</a></li>
+            <li class="contact"><a href="contact.html" target="_parent">Contact</a></li>
+
+            
+        </ul>
+    </nav>
+
+
+    <div>
+
+        <header class="hero">
+
+            <div class="hero-content">
+
+                <h1>Cooked with <br> care.</h1>
+
+                <p>
+                    Classic dishes made fresh every day by our chefs,
+                    served in a warm and elegant room.
+                </p>
+
+                <button class="btn">See the menu</button>
+
+            </div>
+
+            <img src="ama-logo.png" alt="AMA chef hat logo">
+
+        </header>
+
+    </div>
+
+
+    <section>
+
+        <h2>Why people choose AMA</h2>
+
+        <p class="sub">
+            Simple promise: fresh ingredients, generous plates,
+            and service that feels personal.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Chef made</h3>
+                <p>Every dish is prepared from scratch in our open kitchen.</p>
+            </div>
+
+            <div class="card">
+                <h3>Fresh grill</h3>
+                <p>Meat delivered daily and cooked over charcoal.</p>
+            </div>
+
+            <div class="card">
+                <h3>Great for groups</h3>
+                <p>Family tables and a private room for celebrations.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <footer>
+        &copy; 2026 AMA Restaurant. Made by our team.
+    </footer>
+
+</body>
+</html>
